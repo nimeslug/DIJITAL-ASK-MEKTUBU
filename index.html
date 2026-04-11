@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sana Bir Mektup</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/sections.css">
+</head>
+<body>
+
+<div class="preloader" id="preloader"><div class="preloader-text">Bir buket hazırlanıyor...</div><div class="preloader-line"></div></div>
+<div class="particles" id="particles"></div>
+<div class="rose-rain" id="roseRain"></div>
+<div class="hearts-burst" id="heartsBurst"></div>
+
+<section class="hero" id="hero">
+  <div id="fashionFloats"></div>
+  <div class="hero-label">Sana özel bir sayfa</div>
+  <h1 class="hero-title">Beyaz Zambaklar<br>& <em>Kırmızı Güller</em></h1>
+  <div class="hero-divider"></div>
+  <p class="hero-sub">Bazen kelimeler yetmez.<br>Bu buket, söyleyemediklerimi taşıyor sana.</p>
+  <div class="scroll-cue" onclick="document.querySelector('.storm-section').scrollIntoView({behavior:'smooth'})">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span>Kaydır</span>
+  </div>
+</section>
+
+<!-- ══ CONCEPT 1: Fırtınayı Dindiren Liman ══ -->
+<section class="storm-section" id="stormSection">
+  <div class="storm-canvas" id="stormCanvas"></div>
+  <div class="shield-fill"   id="shieldFill"></div>
+  <div class="shield-ring"   id="shieldRing"></div>
+
+  <div class="storm-inner">
+    <h2 class="storm-title">Dokunuşunla<br><em> Her şey parlar</em></h2>
+    <button class="concept-hold-btn" id="stormBtn">Basılı Tut</button>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<section class="bouquet-section">
+  <div class="bouquet-container" id="bouquetContainer">
+    <div class="sparkle-wrap" id="sparkleWrap"></div>
+    <svg class="bouquet-svg" viewBox="0 0 600 800" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="rO" cx="45%" cy="35%"><stop offset="0%" stop-color="#E03040"/><stop offset="40%" stop-color="#C0202E"/><stop offset="75%" stop-color="#8B1A1A"/><stop offset="100%" stop-color="#5A0E0E"/></radialGradient>
+        <radialGradient id="rM" cx="50%" cy="30%"><stop offset="0%" stop-color="#E84050"/><stop offset="50%" stop-color="#C82838"/><stop offset="100%" stop-color="#901820"/></radialGradient>
+        <radialGradient id="rI" cx="55%" cy="25%"><stop offset="0%" stop-color="#F06070"/><stop offset="40%" stop-color="#D83848"/><stop offset="100%" stop-color="#A82030"/></radialGradient>
+        <radialGradient id="rC" cx="50%" cy="40%"><stop offset="0%" stop-color="#A82030"/><stop offset="100%" stop-color="#601018"/></radialGradient>
+        <radialGradient id="lP1" cx="50%" cy="20%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="30%" stop-color="#FFFCF8"/><stop offset="70%" stop-color="#FFF3E8"/><stop offset="100%" stop-color="#F0E0D0"/></radialGradient>
+        <radialGradient id="lP2" cx="40%" cy="25%"><stop offset="0%" stop-color="#FFFEF8"/><stop offset="40%" stop-color="#FFF8F0"/><stop offset="80%" stop-color="#FBEEE2"/><stop offset="100%" stop-color="#E8D6C4"/></radialGradient>
+        <linearGradient id="sG" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#5A8A4A"/><stop offset="50%" stop-color="#3A6A2A"/><stop offset="100%" stop-color="#1E4A16"/></linearGradient>
+        <linearGradient id="lG" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#5A9A48"/><stop offset="50%" stop-color="#3A7A28"/><stop offset="100%" stop-color="#1E5A16"/></linearGradient>
+        <linearGradient id="lG2" x1="1" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#4A8A38"/><stop offset="50%" stop-color="#2A6A18"/><stop offset="100%" stop-color="#184A10"/></linearGradient>
+        <linearGradient id="wG" x1="0" y1="0" x2=".3" y2="1"><stop offset="0%" stop-color="#3A3028"/><stop offset="30%" stop-color="#2A2218"/><stop offset="70%" stop-color="#1E1812"/><stop offset="100%" stop-color="#120E0A"/></linearGradient>
+        <linearGradient id="riG" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#B8983E"/><stop offset="30%" stop-color="#E0CFA0"/><stop offset="50%" stop-color="#C5A55A"/><stop offset="70%" stop-color="#E0CFA0"/><stop offset="100%" stop-color="#B8983E"/></linearGradient>
+        <filter id="sS"><feGaussianBlur in="SourceAlpha" stdDeviation="3"/><feOffset dx="1" dy="2" result="s"/><feFlood flood-color="rgba(0,0,0,0.3)"/><feComposite in2="s" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        <filter id="pS"><feGaussianBlur in="SourceAlpha" stdDeviation="1.5"/><feOffset dx=".5" dy="1"/><feFlood flood-color="rgba(60,10,10,0.35)"/><feComposite in2="offsetBlur" operator="in" result="s"/><feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        <filter id="lGl"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        <pattern id="vP" width="20" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(5)"><line x1="10" y1="0" x2="10" y2="40" stroke="rgba(200,180,160,0.08)" stroke-width=".5"/><line x1="5" y1="0" x2="10" y2="20" stroke="rgba(200,180,160,0.05)" stroke-width=".3"/><line x1="15" y1="0" x2="10" y2="20" stroke="rgba(200,180,160,0.05)" stroke-width=".3"/></pattern>
+        <pattern id="lV" width="12" height="24" patternUnits="userSpaceOnUse"><line x1="6" y1="0" x2="6" y2="24" stroke="rgba(20,60,10,0.25)" stroke-width=".6"/><line x1="2" y1="4" x2="6" y2="12" stroke="rgba(20,60,10,0.15)" stroke-width=".3"/><line x1="10" y1="4" x2="6" y2="12" stroke="rgba(20,60,10,0.15)" stroke-width=".3"/></pattern>
+      </defs>
+
+      <g class="sway-group">
+        <!-- STEMS -->
+        <path class="grow" d="M300 780 C298 700 290 620 278 540 C270 490 258 430 240 370" stroke="url(#sG)" stroke-width="5.5" fill="none" stroke-linecap="round" stroke-dasharray="400" style="animation-delay:.2s"/>
+        <path class="grow" d="M300 780 C302 690 310 610 322 530 C332 480 345 420 360 360" stroke="url(#sG)" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="400" style="animation-delay:.35s"/>
+        <path class="grow" d="M300 780 C296 680 280 590 258 510 C240 450 215 390 190 340" stroke="url(#sG)" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-dasharray="400" style="animation-delay:.5s"/>
+        <path class="grow" d="M300 780 C304 680 325 590 350 510 C368 450 390 395 410 350" stroke="url(#sG)" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-dasharray="400" style="animation-delay:.45s"/>
+        <path class="grow" d="M300 780 C300 680 300 590 300 500 C300 440 300 380 300 320" stroke="url(#sG)" stroke-width="6" fill="none" stroke-linecap="round" stroke-dasharray="400" style="animation-delay:.15s"/>
+        <path class="grow" d="M300 780 C294 700 276 620 252 550 C234 500 210 445 185 400" stroke="url(#sG)" stroke-width="4" fill="none" stroke-linecap="round" stroke-dasharray="400" style="animation-delay:.6s"/>
+        <path class="grow" d="M300 780 C308 700 330 620 356 550 C374 500 396 448 420 400" stroke="url(#sG)" stroke-width="4" fill="none" stroke-linecap="round" stroke-dasharray="400" style="animation-delay:.55s"/>
+
+        <!-- Thorns -->
+        <path class="grow" d="M275 500 L268 493 L275 496" fill="#3A6A2A" style="animation-delay:.8s"/>
+        <path class="grow" d="M282 460 L289 453 L282 456" fill="#3A6A2A" style="animation-delay:.85s"/>
+        <path class="grow" d="M340 480 L347 473 L340 476" fill="#3A6A2A" style="animation-delay:.9s"/>
+
+        <!-- LEAVES -->
+        <g class="grow" style="animation-delay:.9s" filter="url(#sS)">
+          <path d="M268 520 C238 505 218 478 208 445 C225 462 248 488 270 510Z" fill="url(#lG)" opacity=".9"/>
+          <path d="M268 520 C238 505 218 478 208 445 C225 462 248 488 270 510Z" fill="url(#lV)" opacity=".6"/>
+          <path d="M268 520 C250 500 232 475 218 455" stroke="#2A5A1A" stroke-width=".8" fill="none" opacity=".4"/>
+        </g>
+        <g class="grow" style="animation-delay:1s" filter="url(#sS)">
+          <path d="M335 510 C365 495 385 468 395 435 C378 452 355 478 333 500Z" fill="url(#lG2)" opacity=".85"/>
+          <path d="M335 510 C365 495 385 468 395 435 C378 452 355 478 333 500Z" fill="url(#lV)" opacity=".5"/>
+          <path d="M335 510 C355 490 372 468 385 448" stroke="#1E4A16" stroke-width=".8" fill="none" opacity=".4"/>
+        </g>
+        <g class="grow" style="animation-delay:1.05s" filter="url(#sS)">
+          <path d="M285 570 C310 555 328 535 338 508 C322 522 302 545 286 562Z" fill="url(#lG)" opacity=".8"/>
+          <path d="M285 570 L316 530" stroke="#2A5A1A" stroke-width=".6" fill="none" opacity=".35"/>
+        </g>
+        <g class="grow" style="animation-delay:1.1s" filter="url(#sS)">
+          <path d="M252 550 C222 538 200 518 190 492 C208 505 232 528 254 544Z" fill="url(#lG2)" opacity=".75"/>
+          <path d="M252 550 L210 510" stroke="#1E4A16" stroke-width=".6" fill="none" opacity=".3"/>
+        </g>
+
+        <!-- WRAPPING PAPER -->
+        <path d="M195 660 C205 600 230 570 265 548 L300 535 L335 548 C370 570 395 600 405 660 L390 785 C350 800 325 805 300 806 C275 805 250 800 210 785Z" fill="url(#wG)" stroke="rgba(197,165,90,0.15)" stroke-width=".8"/>
+        <path d="M250 570 C250 620 248 680 245 750" stroke="rgba(197,165,90,0.06)" stroke-width="12" fill="none"/>
+        <path d="M350 570 C350 620 352 680 355 750" stroke="rgba(0,0,0,0.15)" stroke-width="8" fill="none"/>
+        <path d="M195 660 C205 600 230 570 265 548" stroke="rgba(255,255,255,0.04)" stroke-width="1.5" fill="none"/>
+
+        <!-- RIBBON -->
+        <path d="M228 598 C265 580 335 580 372 598" fill="none" stroke="url(#riG)" stroke-width="8" stroke-linecap="round"/>
+        <path d="M275 598 C262 630 248 660 232 680 C238 668 240 655 238 640" fill="none" stroke="url(#riG)" stroke-width="5.5" stroke-linecap="round"/>
+        <path d="M325 598 C338 630 352 660 368 680 C362 668 360 655 362 640" fill="none" stroke="url(#riG)" stroke-width="5.5" stroke-linecap="round"/>
+        <ellipse cx="300" cy="594" rx="10" ry="7" fill="#D4B86A" opacity=".6"/>
+
+        <!-- ═══ ROSE 1 — Large center-left ═══ -->
+        <g filter="url(#pS)">
+          <path class="bloom" d="M240 345 C225 320 215 290 220 270 C230 260 250 265 255 280 C260 295 255 325 248 345Z" fill="url(#rO)" style="animation-delay:1.4s"/>
+          <path class="bloom" d="M240 345 C260 325 275 295 270 272 C262 260 242 262 238 278 C234 294 235 325 240 345Z" fill="url(#rO)" style="animation-delay:1.45s" opacity=".95"/>
+          <path class="bloom" d="M240 345 C218 332 200 308 198 285 C200 272 216 268 224 280 C232 292 237 322 240 345Z" fill="url(#rO)" style="animation-delay:1.5s" opacity=".9"/>
+          <path class="bloom" d="M240 345 C258 338 278 318 282 295 C282 280 268 272 258 282 C248 292 244 322 242 345Z" fill="url(#rO)" style="animation-delay:1.55s" opacity=".92"/>
+          <path class="bloom" d="M240 340 C230 322 222 300 226 285 C232 278 244 280 247 290 C250 300 248 325 244 340Z" fill="url(#rM)" style="animation-delay:1.6s"/>
+          <path class="bloom" d="M240 340 C252 325 262 305 258 288 C254 278 242 278 238 288 C234 298 236 325 240 340Z" fill="url(#rM)" style="animation-delay:1.65s"/>
+          <path class="bloom" d="M240 340 C224 328 212 310 214 294 C218 284 230 283 234 292 C238 301 240 325 240 340Z" fill="url(#rM)" style="animation-delay:1.7s" opacity=".9"/>
+          <path class="bloom" d="M240 335 C236 320 232 305 236 296 C240 290 248 292 248 300 C248 308 246 325 243 335Z" fill="url(#rI)" style="animation-delay:1.8s"/>
+          <path class="bloom" d="M240 335 C246 322 252 308 250 298 C247 292 240 292 238 298 C236 304 238 322 240 335Z" fill="url(#rI)" style="animation-delay:1.85s"/>
+          <ellipse class="bloom" cx="240" cy="318" rx="8" ry="10" fill="url(#rC)" style="animation-delay:1.95s"/>
+          <path class="bloom" d="M237 315 C238 310 242 308 244 312 C246 316 243 320 240 318Z" fill="#601018" style="animation-delay:2s"/>
+          <path class="bloom" d="M220 270 C225 265 235 263 240 270" stroke="rgba(255,200,200,0.15)" stroke-width=".5" fill="none" style="animation-delay:1.5s"/>
+        </g>
+
+        <!-- ═══ ROSE 2 — Right ═══ -->
+        <g filter="url(#pS)">
+          <path class="bloom" d="M360 330 C348 308 340 280 344 262 C352 252 368 256 372 270 C376 284 370 312 364 332Z" fill="url(#rO)" style="animation-delay:1.6s"/>
+          <path class="bloom" d="M360 330 C378 312 390 285 386 264 C380 254 364 256 360 270 C356 284 357 312 360 330Z" fill="url(#rO)" style="animation-delay:1.65s" opacity=".94"/>
+          <path class="bloom" d="M360 330 C342 318 326 298 324 278 C326 266 340 262 346 272 C352 282 357 310 360 330Z" fill="url(#rO)" style="animation-delay:1.7s" opacity=".9"/>
+          <path class="bloom" d="M360 330 C374 324 390 308 394 288 C392 276 380 270 372 278 C364 286 362 312 361 330Z" fill="url(#rO)" style="animation-delay:1.75s" opacity=".88"/>
+          <path class="bloom" d="M360 325 C352 310 346 292 350 280 C354 274 364 276 366 284 C368 292 365 314 362 325Z" fill="url(#rM)" style="animation-delay:1.85s"/>
+          <path class="bloom" d="M360 325 C370 312 378 296 375 282 C372 274 362 274 360 282 C358 290 358 312 360 325Z" fill="url(#rM)" style="animation-delay:1.9s"/>
+          <path class="bloom" d="M360 320 C356 308 354 296 358 290 C362 286 366 288 366 294 C366 300 364 312 362 320Z" fill="url(#rI)" style="animation-delay:2s"/>
+          <ellipse class="bloom" cx="360" cy="308" rx="7" ry="9" fill="url(#rC)" style="animation-delay:2.1s"/>
+          <path class="bloom" d="M358 305 C359 301 362 299 363 303 C364 307 361 310 359 308Z" fill="#601018" style="animation-delay:2.15s"/>
+        </g>
+
+        <!-- ═══ ROSE 3 — Small left ═══ -->
+        <g filter="url(#pS)">
+          <path class="bloom" d="M190 320 C180 302 176 280 180 268 C186 260 198 264 200 274 C202 284 198 306 194 320Z" fill="url(#rO)" style="animation-delay:1.9s"/>
+          <path class="bloom" d="M190 320 C202 306 210 286 206 270 C202 262 192 262 189 272 C186 282 188 306 190 320Z" fill="url(#rO)" style="animation-delay:1.95s" opacity=".92"/>
+          <path class="bloom" d="M190 320 C176 310 164 294 166 278 C170 270 180 268 184 276 C188 284 190 306 190 320Z" fill="url(#rO)" style="animation-delay:2s" opacity=".88"/>
+          <path class="bloom" d="M190 315 C186 302 182 290 186 282 C189 278 195 280 196 286 C197 292 195 308 192 315Z" fill="url(#rM)" style="animation-delay:2.1s"/>
+          <path class="bloom" d="M190 315 C196 305 200 293 198 284 C196 279 190 278 188 284 C186 290 188 306 190 315Z" fill="url(#rM)" style="animation-delay:2.15s"/>
+          <ellipse class="bloom" cx="190" cy="304" rx="5.5" ry="7" fill="url(#rC)" style="animation-delay:2.25s"/>
+        </g>
+
+        <!-- ═══ ROSE 4 — Bud ═══ -->
+        <g filter="url(#pS)">
+          <path class="bloom" d="M415 375 C410 358 408 340 412 330 C416 326 422 328 422 336 C422 344 420 362 417 375Z" fill="url(#rO)" style="animation-delay:2.1s"/>
+          <path class="bloom" d="M415 375 C422 362 426 346 424 334 C422 328 416 328 414 334 C412 340 414 360 415 375Z" fill="url(#rM)" style="animation-delay:2.15s"/>
+          <path class="bloom" d="M413 368 C412 356 414 346 416 342 C417 340 419 341 418 346 C417 351 416 362 415 368Z" fill="url(#rI)" style="animation-delay:2.25s"/>
+          <path class="grow" d="M415 375 C408 370 405 358 410 350" stroke="#2A5A1A" stroke-width="1.5" fill="none" style="animation-delay:2s"/>
+          <path class="grow" d="M415 375 C422 370 426 358 420 350" stroke="#2A5A1A" stroke-width="1.5" fill="none" style="animation-delay:2s"/>
+        </g>
+
+        <!-- ═══ LILY 1 — Large center ═══ -->
+        <g filter="url(#lGl)">
+          <path class="bloom-lily" d="M300 310 C290 280 278 240 282 210 C286 195 296 190 300 200 C304 210 304 260 302 310Z" fill="url(#lP1)" style="animation-delay:1.3s"/>
+          <path class="bloom-lily" d="M300 310 C290 280 278 240 282 210 C286 195 296 190 300 200 C304 210 304 260 302 310Z" fill="url(#vP)" style="animation-delay:1.3s" opacity=".6"/>
+          <path class="bloom-lily" d="M300 310 C318 282 338 248 348 220 C354 206 348 194 338 200 C328 206 312 254 304 310Z" fill="url(#lP2)" style="animation-delay:1.45s"/>
+          <path class="bloom-lily" d="M300 310 C318 282 338 248 348 220 C354 206 348 194 338 200 C328 206 312 254 304 310Z" fill="url(#vP)" style="animation-delay:1.45s" opacity=".5"/>
+          <path class="bloom-lily" d="M300 310 C280 284 258 252 246 224 C240 210 248 198 258 204 C268 210 286 256 298 310Z" fill="url(#lP1)" style="animation-delay:1.5s" opacity=".95"/>
+          <path class="bloom-lily" d="M300 310 C280 284 258 252 246 224 C240 210 248 198 258 204 C268 210 286 256 298 310Z" fill="url(#vP)" style="animation-delay:1.5s" opacity=".4"/>
+          <path class="bloom-lily" d="M300 310 C326 288 356 262 372 240 C382 228 378 216 366 218 C354 220 324 260 306 310Z" fill="url(#lP2)" style="animation-delay:1.6s" opacity=".9"/>
+          <path class="bloom-lily" d="M300 310 C274 292 244 268 226 244 C218 232 224 220 234 222 C244 224 278 262 296 310Z" fill="url(#lP1)" style="animation-delay:1.7s" opacity=".88"/>
+          <path class="bloom-lily" d="M300 310 C310 278 322 240 330 215 C336 200 330 190 322 196 C314 202 308 256 302 310Z" fill="url(#lP2)" style="animation-delay:1.55s" opacity=".85"/>
+          <!-- Pistil -->
+          <ellipse class="bloom-lily" cx="300" cy="308" rx="6" ry="5" fill="#D8E8B0" style="animation-delay:2s" opacity=".8"/>
+          <!-- Stamens -->
+          <line class="bloom-lily" x1="300" y1="308" x2="294" y2="278" stroke="#8A9A5A" stroke-width="1" style="animation-delay:2.1s"/>
+          <line class="bloom-lily" x1="300" y1="308" x2="306" y2="276" stroke="#8A9A5A" stroke-width="1" style="animation-delay:2.15s"/>
+          <line class="bloom-lily" x1="300" y1="308" x2="300" y2="272" stroke="#8A9A5A" stroke-width="1" style="animation-delay:2.2s"/>
+          <line class="bloom-lily" x1="300" y1="308" x2="288" y2="282" stroke="#8A9A5A" stroke-width="1" style="animation-delay:2.25s"/>
+          <line class="bloom-lily" x1="300" y1="308" x2="312" y2="280" stroke="#8A9A5A" stroke-width="1" style="animation-delay:2.3s"/>
+          <!-- Anthers -->
+          <ellipse class="bloom-lily" cx="294" cy="276" rx="3" ry="5" fill="#C5883A" transform="rotate(-12 294 276)" style="animation-delay:2.35s"/>
+          <ellipse class="bloom-lily" cx="306" cy="274" rx="3" ry="5" fill="#C5883A" transform="rotate(10 306 274)" style="animation-delay:2.35s"/>
+          <ellipse class="bloom-lily" cx="300" cy="270" rx="2.5" ry="5" fill="#D09840" style="animation-delay:2.35s"/>
+          <ellipse class="bloom-lily" cx="288" cy="280" rx="3" ry="4.5" fill="#C5883A" transform="rotate(-20 288 280)" style="animation-delay:2.35s"/>
+          <ellipse class="bloom-lily" cx="312" cy="278" rx="3" ry="4.5" fill="#C5883A" transform="rotate(18 312 278)" style="animation-delay:2.35s"/>
+          <!-- Spots -->
+          <circle class="bloom-lily" cx="296" cy="288" r="1.2" fill="rgba(180,120,80,0.2)" style="animation-delay:2.4s"/>
+          <circle class="bloom-lily" cx="304" cy="286" r="1" fill="rgba(180,120,80,0.18)" style="animation-delay:2.4s"/>
+          <circle class="bloom-lily" cx="292" cy="282" r=".8" fill="rgba(180,120,80,0.15)" style="animation-delay:2.4s"/>
+          <circle class="bloom-lily" cx="308" cy="284" r=".9" fill="rgba(180,120,80,0.15)" style="animation-delay:2.4s"/>
+          <circle class="bloom-lily" cx="300" cy="292" r="1.1" fill="rgba(180,120,80,0.2)" style="animation-delay:2.4s"/>
+        </g>
+
+        <!-- ═══ LILY 2 — Right ═══ -->
+        <g filter="url(#lGl)">
+          <path class="bloom-lily" d="M390 340 C382 316 376 286 380 264 C384 252 392 250 394 258 C396 266 394 308 392 340Z" fill="url(#lP1)" style="animation-delay:1.8s" opacity=".92"/>
+          <path class="bloom-lily" d="M390 340 C404 320 418 294 424 272 C428 260 422 252 414 256 C406 260 398 304 392 340Z" fill="url(#lP2)" style="animation-delay:1.9s" opacity=".88"/>
+          <path class="bloom-lily" d="M390 340 C376 322 360 298 352 276 C348 264 354 254 362 258 C370 262 382 304 388 340Z" fill="url(#lP1)" style="animation-delay:1.95s" opacity=".86"/>
+          <path class="bloom-lily" d="M390 340 C410 324 430 304 438 282 C442 272 436 264 428 268 C420 272 404 308 394 340Z" fill="url(#lP2)" style="animation-delay:2s" opacity=".82"/>
+          <path class="bloom-lily" d="M390 340 C372 326 352 306 344 286 C340 276 346 268 354 270 C362 272 378 306 388 340Z" fill="url(#lP1)" style="animation-delay:2.05s" opacity=".8"/>
+          <line class="bloom-lily" x1="390" y1="336" x2="386" y2="310" stroke="#8A9A5A" stroke-width=".8" style="animation-delay:2.4s"/>
+          <line class="bloom-lily" x1="390" y1="336" x2="394" y2="308" stroke="#8A9A5A" stroke-width=".8" style="animation-delay:2.4s"/>
+          <line class="bloom-lily" x1="390" y1="336" x2="390" y2="306" stroke="#8A9A5A" stroke-width=".8" style="animation-delay:2.4s"/>
+          <ellipse class="bloom-lily" cx="386" cy="308" rx="2.5" ry="4" fill="#C5883A" style="animation-delay:2.5s"/>
+          <ellipse class="bloom-lily" cx="394" cy="306" rx="2.5" ry="4" fill="#C5883A" style="animation-delay:2.5s"/>
+          <ellipse class="bloom-lily" cx="390" cy="304" rx="2" ry="4" fill="#D09840" style="animation-delay:2.5s"/>
+          <circle class="bloom-lily" cx="388" cy="322" r="1" fill="rgba(180,120,80,0.18)" style="animation-delay:2.5s"/>
+          <circle class="bloom-lily" cx="392" cy="318" r=".8" fill="rgba(180,120,80,0.15)" style="animation-delay:2.5s"/>
+        </g>
+
+        <!-- ═══ LILY 3 — Left bud ═══ -->
+        <g filter="url(#lGl)">
+          <path class="bloom-lily" d="M180 380 C176 362 174 340 178 326 C181 318 186 318 188 324 C190 330 186 362 184 378Z" fill="url(#lP1)" style="animation-delay:2.2s" opacity=".85"/>
+          <path class="bloom-lily" d="M180 380 C190 366 198 348 200 332 C202 322 196 316 190 320 C184 324 182 356 182 378Z" fill="url(#lP2)" style="animation-delay:2.3s" opacity=".8"/>
+          <path class="bloom-lily" d="M180 380 C170 368 162 350 160 334 C158 324 164 318 170 322 C176 326 180 358 180 378Z" fill="url(#lP1)" style="animation-delay:2.35s" opacity=".78"/>
+          <path class="grow" d="M178 380 C172 375 168 365 172 355" stroke="#3A6A2A" stroke-width="1.2" fill="none" style="animation-delay:2.1s"/>
+          <line class="bloom-lily" x1="182" y1="370" x2="180" y2="352" stroke="#8A9A5A" stroke-width=".6" style="animation-delay:2.5s"/>
+          <ellipse class="bloom-lily" cx="180" cy="350" rx="2" ry="3" fill="#C5883A" style="animation-delay:2.55s"/>
+        </g>
+
+        <!-- Baby's breath filler -->
+        <g class="grow" style="animation-delay:2.3s" opacity=".5">
+          <circle cx="210" cy="350" r="3" fill="#F8F4EE"/><circle cx="215" cy="345" r="2.5" fill="#FFF8F2"/>
+          <circle cx="205" cy="355" r="2" fill="#F0EAE0"/><circle cx="218" cy="355" r="2.5" fill="#F8F4EE"/>
+        </g>
+        <g class="grow" style="animation-delay:2.35s" opacity=".45">
+          <circle cx="380" cy="365" r="2.5" fill="#F8F4EE"/><circle cx="375" cy="358" r="2" fill="#FFF8F2"/><circle cx="385" cy="360" r="3" fill="#F0EAE0"/>
+        </g>
+        <g class="grow" style="animation-delay:2.4s" opacity=".4">
+          <circle cx="320" cy="350" r="2" fill="#F8F4EE"/><circle cx="325" cy="345" r="2.5" fill="#FFF8F2"/>
+          <circle cx="280" cy="348" r="2" fill="#F0EAE0"/><circle cx="276" cy="342" r="2.5" fill="#F8F4EE"/>
+        </g>
+      </g>
+    </svg>
+  </div>
+</section>
+
+
+
+<section class="cards-section">
+  <div class="section-label" id="cardsLabel">Dokunarak keşfet</div>
+  <div class="cards-grid">
+    <div class="card" data-delay="0" onclick="this.classList.toggle('open')">
+      <span class="card-icon">🤍</span>
+      <div class="card-title">Beyaz Zambak</div>
+      <div class="card-text">Beyaz zambaklar saflığı ve samimiyeti temsil eder. Tıpkı sana karşı olan duygularım gibi saf, ve gerçek.</div>
+      <div class="card-hint">Tıkla & keşfet →</div>
+    </div>
+    <div class="card" data-delay="200" onclick="this.classList.toggle('open')">
+      <span class="card-icon">🌹</span>
+      <div class="card-title">Kırmızı Gül</div>
+      <div class="card-text">Kırmızı güller, yüzyıllardır aşkın en derin sembolü. Sana her gül verdiğimde, aslında "sen benim için vazgeçilmezsin" diyorum. Bu güller, söyleyemediğim her "seni seviyorum"u taşıyor.</div>
+      <div class="card-hint">Tıkla & keşfet →</div>
+    </div>
+    <div class="card" data-delay="400" onclick="this.classList.toggle('open')">
+      <span class="card-icon">✨</span>
+      <div class="card-title">Birlikte</div>
+      <div class="card-text">Zambaklar ve güller bir araya geldiğinde, ortaya hem zarafet hem tutku çıkar. Tıpkı ikimiz gibi farklıyız ama bir arada çok güzeliz. Bu buket, bu inancın simgesi.</div>
+      <div class="card-hint">Tıkla & keşfet →</div>
+    </div>
+  </div>
+</section>
+
+<section class="letter-section letter-section-2">
+  <div style="font-size:.55rem;letter-spacing:.6em;text-transform:uppercase;color:var(--gold);opacity:.45;text-align:center;margin-bottom:.5rem"></div>
+  <div class="letter" id="letter" style="position:relative">
+    <div class="frost-warm" id="frostWarm"></div>
+    <div class="frost-overlay" id="frostOverlay"></div>
+    <div class="letter-date">Sana özel bir mektup</div>
+<p>Bu buketi, aramızdaki o köklü bağın ve kelimelerle anlatılamayan o derin sevginin sessiz bir şahidi olması için kendi ellerimle kodladım.</p>
+    <p>Bilmeni istiyorum ki her sabah uyandığımda ilk düşündüğüm sensin, her gece gözlerimi kapadığımda son düşündüğüm de sen.</p>
+    <p>Bu sayfayı, içimde kopan fırtınaları dindirmesi ve sana olan o en saf "seni seviyorum" hissini ulaştırması için hazırladım.</p>
+    <p>Sen benim beyaz zambağımsın saf, zarif ve eşsiz. Ve sen benim kırmızı gülümsün tutkulu, güçlü ve unutulmaz.</p>
+    <div class="letter-sign">Seni çok seven ben ♥</div>
+  </div>
+  <div class="frost-btn-area">
+    <div class="frost-hint" id="frostHint">Elimi Tut — Basılı Tut</div>
+    <div class="frost-bar"><div class="frost-bar-fill" id="frostBarFill"></div></div>
+    <button class="concept-hold-btn" id="frostBtn">Elimi Tut</button>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ══ CONCEPT 3: Kintsugi ══ -->
+<section class="kintsugi-section concept-section" id="kinSection">
+  <div class="kin-num">Kintsugi — Kırıkları Altınla Onarmak</div>
+  <h2 class="kin-title">Sen<br><em>Çok Değerlisin</em></h2>
+  <p class="kin-msg" id="kinMsg">
+    Bana güvenirsen, o kırıklarını altınla sararım.
+  </p>
+
+  <div class="kintsugi-wrap">
+    <svg class="kintsugi-svg" id="kinSvg" viewBox="0 0 460 320" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%"   stop-color="#E0CFA0"/>
+          <stop offset="40%"  stop-color="#C5A55A"/>
+          <stop offset="70%"  stop-color="#D4B86A"/>
+          <stop offset="100%" stop-color="#B8983E"/>
+        </linearGradient>
+        <filter id="goldGlow">
+          <feGaussianBlur stdDeviation="2.5" result="blur"/>
+          <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+      </defs>
+      <!-- Dark ceramic base -->
+      <rect width="460" height="320" fill="#090706" rx="4"/>
+      <rect width="460" height="320" fill="url(#ceramicNoise)" rx="4" opacity=".4"/>
+
+      <!-- Base cracks (faint white/grey) -->
+      <g class="crack-base" stroke-width="1">
+        <path d="M230 160 L180 80 L140 40"/>
+        <path d="M230 160 L280 70 L320 20"/>
+        <path d="M230 160 L320 200 L420 260"/>
+        <path d="M230 160 L140 240 L60 300"/>
+        <path d="M230 160 L230 290 L210 320"/>
+        <path d="M180 80 L120 60 L80 80"/>
+        <path d="M280 70 L340 90 L380 70"/>
+        <path d="M320 200 L360 180 L420 160"/>
+        <path d="M140 240 L100 220 L40 240"/>
+        <path d="M180 80 L200 110 L230 160"/>
+        <path d="M280 70 L260 110 L230 160"/>
+      </g>
+
+      <!-- Gold fill cracks (animated) -->
+      <g filter="url(#goldGlow)">
+        <path class="crack-gold" id="cg1" d="M230 160 L180 80 L140 40"           stroke="url(#goldGrad)" stroke-width="1.8" stroke-dasharray="220" stroke-dashoffset="220"/>
+        <path class="crack-gold" id="cg2" d="M230 160 L280 70 L320 20"           stroke="url(#goldGrad)" stroke-width="1.8" stroke-dasharray="240" stroke-dashoffset="240"/>
+        <path class="crack-gold" id="cg3" d="M230 160 L320 200 L420 260"         stroke="url(#goldGrad)" stroke-width="1.8" stroke-dasharray="250" stroke-dashoffset="250"/>
+        <path class="crack-gold" id="cg4" d="M230 160 L140 240 L60 300"          stroke="url(#goldGrad)" stroke-width="1.8" stroke-dasharray="250" stroke-dashoffset="250"/>
+        <path class="crack-gold" id="cg5" d="M230 160 L230 290 L210 320"         stroke="url(#goldGrad)" stroke-width="1.6" stroke-dasharray="180" stroke-dashoffset="180"/>
+        <path class="crack-gold" id="cg6" d="M180 80 L120 60 L80 80"             stroke="url(#goldGrad)" stroke-width="1.4" stroke-dasharray="120" stroke-dashoffset="120"/>
+        <path class="crack-gold" id="cg7" d="M280 70 L340 90 L380 70"            stroke="url(#goldGrad)" stroke-width="1.4" stroke-dasharray="110" stroke-dashoffset="110"/>
+        <path class="crack-gold" id="cg8" d="M320 200 L360 180 L420 160"         stroke="url(#goldGrad)" stroke-width="1.4" stroke-dasharray="120" stroke-dashoffset="120"/>
+        <path class="crack-gold" id="cg9" d="M140 240 L100 220 L40 240"          stroke="url(#goldGrad)" stroke-width="1.4" stroke-dasharray="120" stroke-dashoffset="120"/>
+        <path class="crack-gold" id="cg10" d="M180 80 L200 110 L230 160"         stroke="url(#goldGrad)" stroke-width="1.3" stroke-dasharray="100" stroke-dashoffset="100"/>
+        <path class="crack-gold" id="cg11" d="M280 70 L260 110 L230 160"         stroke="url(#goldGrad)" stroke-width="1.3" stroke-dasharray="100" stroke-dashoffset="100"/>
+      </g>
+
+      <!-- Gold center orb (appears at completion) -->
+      <circle id="kinOrb" cx="230" cy="160" r="0" fill="rgba(197,165,90,0)" opacity="0">
+        <animate attributeName="opacity" from="0" to="0" dur="0.1s" fill="freeze" id="kinOrbAnim"/>
+      </circle>
+    </svg>
+  </div>
+
+  <button class="concept-hold-btn" id="kinBtn">Basılı Tut — 3 Saniye</button>
+</section>
+
+<div class="section-divider"></div>
+
+<section class="final-section">
+  <div class="pulse-wrap" id="pulseWrap">
+    <div class="pulse-ring"></div>
+    <div class="pulse-ring"></div>
+    <div class="pulse-ring"></div>
+    <button class="final-btn" id="acceptBtn" onclick="triggerMagic()"><span>Buketini Kabul Et</span></button>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <svg class="capy" viewBox="0 0 80 54" xmlns="http://www.w3.org/2000/svg" aria-label="capybara">
+      <!-- body -->
+      <ellipse cx="40" cy="34" rx="28" ry="16" fill="#8B6F47"/>
+      <!-- head -->
+      <ellipse cx="62" cy="24" rx="14" ry="11" fill="#8B6F47"/>
+      <!-- nose/snout -->
+      <ellipse cx="72" cy="27" rx="6" ry="4.5" fill="#7A5F3A"/>
+      <!-- nostrils -->
+      <circle cx="70" cy="26" r="1" fill="#5A4028"/>
+      <circle cx="74" cy="26" r="1" fill="#5A4028"/>
+      <!-- eye -->
+      <circle cx="66" cy="20" r="2.2" fill="#2A1A0A"/>
+      <circle cx="67" cy="19.2" r=".7" fill="rgba(255,255,255,.55)"/>
+      <!-- ear -->
+      <ellipse cx="59" cy="14" rx="4" ry="3" fill="#7A5F3A"/>
+      <ellipse cx="59" cy="14" rx="2.2" ry="1.6" fill="#C49A6C" opacity=".6"/>
+      <!-- front legs -->
+      <rect x="20" y="46" width="7" height="8" rx="3" fill="#7A5F3A"/>
+      <rect x="31" y="46" width="7" height="8" rx="3" fill="#7A5F3A"/>
+      <!-- back legs -->
+      <rect x="44" y="46" width="7" height="8" rx="3" fill="#7A5F3A"/>
+      <rect x="55" y="46" width="7" height="8" rx="3" fill="#7A5F3A"/>
+      <!-- flower on head -->
+      <circle cx="54" cy="10" r="3.5" fill="#E0C8A0" opacity=".7"/>
+      <circle cx="54" cy="10" r="1.8" fill="#C5A55A"/>
+      <ellipse cx="50.5" cy="9" rx="2.5" ry="1.5" fill="#E8D4B0" opacity=".8" transform="rotate(-30 50.5 9)"/>
+      <ellipse cx="57.5" cy="9" rx="2.5" ry="1.5" fill="#E8D4B0" opacity=".8" transform="rotate(30 57.5 9)"/>
+      <ellipse cx="54" cy="6.5" rx="2.5" ry="1.5" fill="#E8D4B0" opacity=".8"/>
+    </svg>
+    <p class="footer-credit"><span>nimeslug</span></p>
+  </div>
+</footer>
+
+<!-- Scripts -->
+<script src="js/preloader.js"></script>
+<script src="js/bouquet.js"></script>
+<script src="js/particles.js"></script>
+<script src="js/cards.js"></script>
+<script src="js/effects.js"></script>
+<script src="js/storm.js"></script>
+</body>
+</html>
