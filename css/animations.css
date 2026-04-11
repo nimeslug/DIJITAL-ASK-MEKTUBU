@@ -1,0 +1,32 @@
+/* ══════════════════════════════════════════
+   ANIMATIONS — All Keyframes
+   ══════════════════════════════════════════ */
+
+/* Preloader */
+@keyframes loadBar{to{width:100%}}
+
+/* Hero */
+@keyframes scrollPulse{0%,100%{opacity:.3;transform:scaleY(.7)}50%{opacity:1;transform:scaleY(1)}}
+@keyframes revealUp{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+@keyframes wheelDrop{0%,100%{transform:translateY(0);opacity:1}60%{transform:translateY(8px);opacity:0}}
+
+/* Bouquet */
+@keyframes bloomIn{0%{opacity:0;transform:scale(0) rotate(60deg)}40%{opacity:.8}100%{opacity:1;transform:scale(1) rotate(0deg)}}
+@keyframes lilyIn{0%{opacity:0;transform:scaleY(.05) scaleX(.2)}30%{opacity:.7}100%{opacity:1;transform:scaleY(1) scaleX(1)}}
+@keyframes growIn{0%{opacity:0;stroke-dashoffset:400}100%{opacity:1;stroke-dashoffset:0}}
+@keyframes sway{0%,100%{transform:rotate(-.8deg)}50%{transform:rotate(.8deg)}}
+@keyframes sparklePop{0%,100%{opacity:0;transform:scale(0) rotate(0deg)}25%{opacity:.9;transform:scale(1) rotate(20deg)}75%{opacity:.4;transform:scale(.7) rotate(-10deg)}}
+
+/* Particles */
+@keyframes drift{0%{transform:translateY(100vh) translateX(0);opacity:0}10%{opacity:.4}90%{opacity:.1}100%{transform:translateY(-10vh) translateX(30px);opacity:0}}
+
+/* Storm */
+@keyframes spDrift{0%{opacity:0;transform:translate(0,0) rotate(0deg)}8%{opacity:.7}88%{opacity:.2}100%{opacity:0;transform:translate(var(--tx),var(--ty)) rotate(var(--tr))}}
+@keyframes sRingPulse{0%,100%{transform:translate(-50%,-50%) scale(1);opacity:.55}50%{transform:translate(-50%,-50%) scale(1.08);opacity:.9}}
+
+/* Rose rain & hearts */
+@keyframes fallRose{0%{transform:translateY(-40px) rotate(0deg);opacity:0}10%{opacity:1}90%{opacity:.6}100%{transform:translateY(110vh) rotate(1080deg);opacity:0}}
+
+/* Pulse rings */
+@keyframes fastBeat{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.7);opacity:0}}
+@keyframes calmBeat{0%{transform:scale(1);opacity:.7}100%{transform:scale(2.1);opacity:0}}
