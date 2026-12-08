@@ -6,48 +6,48 @@
 .preloader{position:fixed;inset:0;z-index:9999;background:var(--noir);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:1.5rem;transition:opacity .8s,visibility .8s}
 .preloader.hidden{opacity:0;visibility:hidden;pointer-events:none}
 .preloader-line{width:120px;height:1px;background:var(--text-muted);position:relative;overflow:hidden}
-.preloader-line::after{content:'';position:absolute;left:0;top:0;height:100%;width:0;background:var(--gold);animation:loadBar 2.5s ease-in-out forwards}
+.preloader-line::after{content:'';position:absolute;left:0;top:0;height:100%;width:0;background:var(--rosegold);animation:loadBar 2.5s ease-in-out forwards}
 .preloader-text{font-size:.7rem;letter-spacing:.4em;text-transform:uppercase;color:var(--text-muted);font-weight:300}
 
 /* ── Cards ── */
-.card{background:linear-gradient(145deg,rgba(30,25,20,.9),rgba(20,16,12,.95));border:1px solid rgba(197,165,90,.12);border-radius:2px;padding:2.5rem 2rem;cursor:pointer;opacity:0;transform:translateY(40px);transition:all .8s cubic-bezier(.16,1,.3,1);position:relative;overflow:hidden}
+.card{background:linear-gradient(145deg,rgba(40,20,30,.9),rgba(24,12,19,.95));border:1px solid rgba(226,180,164,.12);border-radius:2px;padding:2.5rem 2rem;cursor:pointer;opacity:0;transform:translateY(40px);transition:all .8s cubic-bezier(.16,1,.3,1);position:relative;overflow:hidden}
 .card.visible{opacity:1;transform:translateY(0)}
-.card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);transform:scaleX(0);transition:transform .6s}
+.card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--rosegold),transparent);transform:scaleX(0);transition:transform .6s}
 .card:hover::before{transform:scaleX(1)}
-.card:hover{border-color:rgba(197,165,90,.3);box-shadow:0 20px 60px rgba(0,0,0,.4);transform:translateY(-4px)!important}
+.card:hover{border-color:rgba(226,180,164,.3);box-shadow:0 20px 60px rgba(0,0,0,.4);transform:translateY(-4px)!important}
 .card-icon{font-size:1.8rem;margin-bottom:1.2rem;display:block}
 .card-title{font-family:'Bodoni Moda',serif;font-size:1.3rem;color:var(--cream);margin-bottom:.8rem}
 .card-text{font-size:.95rem;line-height:1.7;color:var(--text-light);font-weight:300;display:none}
-.card-hint{font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-top:1rem;opacity:.6;transition:opacity .3s}
+.card-hint{font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;color:var(--rosegold);margin-top:1rem;opacity:.6;transition:opacity .3s}
 .card:hover .card-hint{opacity:1}
 .card.open .card-text{display:block;animation:revealUp .6s ease forwards}
 .card.open .card-hint{display:none}
 
 /* ── Letter ── */
-.letter{max-width:560px;width:100%;background:linear-gradient(170deg,rgba(35,28,22,.95),rgba(18,14,10,.98));border:1px solid rgba(197,165,90,.15);padding:clamp(2rem,5vw,4rem);position:relative;opacity:0;transform:translateY(40px);transition:all 1.2s cubic-bezier(.16,1,.3,1)}
+.letter{max-width:560px;width:100%;background:linear-gradient(170deg,rgba(44,22,33,.95),rgba(22,11,17,.98));border:1px solid rgba(226,180,164,.15);padding:clamp(2rem,5vw,4rem);position:relative;opacity:0;transform:translateY(40px);transition:all 1.2s cubic-bezier(.16,1,.3,1)}
 .letter.visible{opacity:1;transform:translateY(0)}
-.letter::before,.letter::after{content:'';position:absolute;width:30px;height:30px;border-color:var(--gold);border-style:solid;opacity:.3}
+.letter::before,.letter::after{content:'';position:absolute;width:30px;height:30px;border-color:var(--rosegold);border-style:solid;opacity:.3}
 .letter::before{top:1rem;left:1rem;border-width:1px 0 0 1px}
 .letter::after{bottom:1rem;right:1rem;border-width:0 1px 1px 0}
-.letter-date{font-size:.6rem;letter-spacing:.5em;text-transform:uppercase;color:var(--gold);margin-bottom:2rem}
+.letter-date{font-size:.6rem;letter-spacing:.5em;text-transform:uppercase;color:var(--rosegold);margin-bottom:2rem}
 .letter p{font-size:clamp(1rem,2.5vw,1.15rem);line-height:2;color:var(--text-light);font-weight:300;margin-bottom:1.5rem;font-style:italic}
 .letter p:last-of-type{margin-bottom:0}
-.letter-sign{margin-top:2.5rem;text-align:right;font-family:'Bodoni Moda',serif;font-size:1.4rem;font-style:italic;color:var(--cream)}
+.letter-sign{margin-top:2.5rem;text-align:right;font-family:'Great Vibes',cursive;font-size:2.1rem;color:var(--blush)}
 
 /* ── Section label ── */
-.section-label{font-size:.6rem;letter-spacing:.5em;text-transform:uppercase;color:var(--gold);text-align:center;opacity:0;transform:translateY(20px);transition:all 1s}
+.section-label{font-size:.6rem;letter-spacing:.5em;text-transform:uppercase;color:var(--rosegold);text-align:center;opacity:0;transform:translateY(20px);transition:all 1s}
 .section-label.visible{opacity:1;transform:translateY(0)}
 
 /* ── Section divider ── */
-.section-divider{width:1px;height:80px;background:linear-gradient(to bottom,transparent,rgba(197,165,90,.18),transparent);margin:0 auto}
+.section-divider{width:1px;height:80px;background:linear-gradient(to bottom,transparent,rgba(226,180,164,.18),transparent);margin:0 auto}
 
 /* ── Shared hold button ── */
-.concept-hold-btn{background:transparent;border:1px solid rgba(197,165,90,.3);color:var(--text-muted);font-family:'Cormorant Garamond',serif;font-size:.82rem;letter-spacing:.3em;text-transform:uppercase;padding:.85rem 2.2rem;cursor:pointer;user-select:none;-webkit-user-select:none;touch-action:none;transition:border-color .4s,color .4s,box-shadow .4s}
-.concept-hold-btn.holding{border-color:var(--gold);color:var(--gold);box-shadow:0 0 22px rgba(197,165,90,.15)}
+.concept-hold-btn{background:transparent;border:1px solid rgba(226,180,164,.3);color:var(--text-muted);font-family:'Cormorant Garamond',serif;font-size:.82rem;letter-spacing:.3em;text-transform:uppercase;padding:.85rem 2.2rem;cursor:pointer;user-select:none;-webkit-user-select:none;touch-action:none;transition:border-color .4s,color .4s,box-shadow .4s}
+.concept-hold-btn.holding{border-color:var(--rosegold);color:var(--rosegold);box-shadow:0 0 22px rgba(226,180,164,.15)}
 
 /* ── Final button ── */
-.final-btn{background:transparent;border:1px solid var(--gold);color:var(--gold);font-family:'Cormorant Garamond',serif;font-size:1rem;letter-spacing:.25em;text-transform:uppercase;padding:1rem 3rem;cursor:pointer;position:relative;overflow:hidden;transition:all .5s}
-.final-btn::before{content:'';position:absolute;inset:0;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .5s;z-index:0}
+.final-btn{background:transparent;border:1px solid var(--rosegold);color:var(--rosegold);font-family:'Cormorant Garamond',serif;font-size:1rem;letter-spacing:.25em;text-transform:uppercase;padding:1rem 3rem;cursor:pointer;position:relative;overflow:hidden;transition:all .5s}
+.final-btn::before{content:'';position:absolute;inset:0;background:var(--rosegold);transform:scaleX(0);transform-origin:left;transition:transform .5s;z-index:0}
 .final-btn:hover::before{transform:scaleX(1)}
 .final-btn:hover{color:var(--noir)}
 .final-btn span{position:relative;z-index:1}
@@ -60,9 +60,61 @@
 .hearts-burst.active{display:flex;align-items:center;justify-content:center}
 
 /* ── Footer ── */
-.footer{padding:3rem 1rem;text-align:center;border-top:1px solid rgba(197,165,90,.08)}
-.footer-inner{display:flex;flex-direction:column;align-items:center;gap:1rem}
-.capy{width:80px;height:54px;opacity:.45;transition:opacity .4s}
-.capy:hover{opacity:.9}
-.footer-credit{font-size:.55rem;letter-spacing:.45em;text-transform:uppercase;color:var(--text-muted)}
-.footer-credit span{color:var(--gold);opacity:.7}
+.footer{padding:3rem 1rem;text-align:center;border-top:1px solid rgba(226,180,164,.08)}
+.footer-inner{display:flex;flex-direction:column;align-items:center;gap:.2rem}
+/* İmza: kendini çizen gül + el yazısı isim */
+.sig-rose{width:70px;height:auto;margin-bottom:.2rem;overflow:visible}
+.sig-rose .sr{stroke-width:1.15;stroke-dasharray:1;stroke-dashoffset:1}
+.sig-rose .sr-bloom{stroke:var(--rose)}
+.sig-rose .sr-stem,.sig-rose .sr-leaf{stroke:var(--rosegold);opacity:.75}
+.signature.visible .sr{animation:sigDraw 1.6s ease forwards}
+.signature.visible .sr-bloom:nth-of-type(2){animation-delay:.35s}
+.signature.visible .sr-bloom:nth-of-type(3){animation-delay:.6s}
+.signature.visible .sr-bloom:nth-of-type(4){animation-delay:.8s}
+.signature.visible .sr-stem{animation-delay:1s}
+.signature.visible .sr-leaf{animation-delay:1.5s}
+.sig-name{font-family:'Great Vibes',cursive;font-size:2.4rem;line-height:1.1;color:var(--blush);opacity:0;transform:translateY(6px);transition:opacity 1.4s ease 1.8s,transform 1.4s ease 1.8s;text-shadow:0 0 24px rgba(232,144,170,.25)}
+.sig-note{font-size:.55rem;letter-spacing:.45em;text-transform:uppercase;color:var(--text-muted);opacity:0;transition:opacity 1.2s ease 2.6s}
+.signature.visible .sig-name{opacity:1;transform:none}
+.signature.visible .sig-note{opacity:.7}
+
+/* ── Mektup: daktilo efekti ── */
+.letter .tw-rest{color:inherit;transition:color .9s ease}
+.letter.tw-started .tw-rest{color:transparent}
+.letter p.tw-active .tw-shown::after{content:'';display:inline-block;width:1px;height:1.05em;margin-left:2px;vertical-align:-.15em;background:var(--blush);animation:caretBlink .9s steps(1) infinite}
+.letter.tw-started:not(.tw-done){cursor:pointer}
+.letter-sign.tw-sign{opacity:0;transform:translateY(10px);transition:opacity 1.6s ease,transform 1.6s ease}
+.letter-sign.tw-sign.tw-show{opacity:1;transform:none}
+
+/* ── 3D taç yaprağı yağmuru ── */
+.petal-canvas{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:150;transition:opacity .3s}
+
+/* ── Fon müziği butonu ── */
+.music-btn{position:fixed;right:1.4rem;bottom:1.4rem;z-index:200;height:48px;min-width:48px;padding:0 15px;border-radius:24px;display:flex;align-items:center;gap:.6rem;cursor:pointer;
+  background:rgba(36,16,25,.55);border:1px solid rgba(226,180,164,.35);color:var(--blush);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 6px 24px rgba(0,0,0,.35);
+  font-family:'Cormorant Garamond',serif;transition:border-color .4s,box-shadow .4s,background .4s}
+.music-btn:hover{border-color:var(--rose);box-shadow:0 6px 28px rgba(232,144,170,.25)}
+.music-icon{font-size:1.25rem;line-height:1;transition:transform .4s}
+.music-bars{display:none;align-items:flex-end;gap:2px;height:14px}
+.music-bars i{display:block;width:2px;height:4px;background:var(--rose);border-radius:1px;animation:musicBar 1s ease-in-out infinite}
+.music-bars i:nth-child(2){animation-delay:.2s}.music-bars i:nth-child(3){animation-delay:.4s}.music-bars i:nth-child(4){animation-delay:.1s}
+.music-btn.playing .music-bars{display:flex}
+.music-btn.playing{border-color:rgba(232,144,170,.6);background:rgba(60,22,40,.6)}
+.music-label{max-width:0;overflow:hidden;white-space:nowrap;font-size:.8rem;letter-spacing:.12em;opacity:0;transition:max-width .6s ease,opacity .5s ease}
+.music-btn.show-label .music-label,.music-btn:hover .music-label{max-width:240px;opacity:.9}
+@media(max-width:600px){.music-btn{right:1rem;bottom:1rem}.music-btn:hover .music-label{max-width:0;opacity:0}.music-btn.show-label .music-label{max-width:200px;opacity:.9}}
+
+/* Buket kabul edildikten sonra buton */
+.final-btn.accepted{border-color:var(--rose);color:var(--rose);cursor:default;box-shadow:0 0 30px rgba(232,144,170,.25)}
+.final-btn.accepted::before{transform:scaleX(0)!important}
+.final-btn.accepted:hover{color:var(--rose)}
+
+/* Müzik butonu: henüz çalınmadıysa dikkat çeken davet hâli */
+.music-btn{opacity:0;animation:musicIn 1s ease 3.6s forwards}
+.music-btn.invite{background:rgba(232,144,170,.16);border-color:rgba(232,144,170,.65);color:var(--cream)}
+.music-btn.invite .music-label{max-width:240px;opacity:.95}
+.music-btn.invite::before,.music-btn.invite::after{content:'';position:absolute;inset:-1px;border-radius:inherit;border:1px solid var(--rose);pointer-events:none;animation:musicPing 2.6s ease-out infinite}
+.music-btn.invite::after{animation-delay:1.3s}
+.music-btn.invite .music-icon{animation:noteBob 1.6s ease-in-out infinite;color:var(--rose)}
+@media(max-width:600px){.music-btn.invite .music-label{max-width:200px;opacity:.95}}

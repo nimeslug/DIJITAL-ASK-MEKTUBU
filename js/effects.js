@@ -2,7 +2,7 @@
 function triggerRoseRain() {
   const c = document.getElementById('roseRain');
   c.classList.add('active');
-  const p = ['🌹', '🤍', '💫', '🌸', '❤️', '🤍'];
+  const p = ['🌸', '🤍', '💗', '🌷', '🤍', '✨'];
   for (let i = 0; i < 50; i++) {
     const el = document.createElement('div');
     el.classList.add('falling-rose');
@@ -19,7 +19,7 @@ function triggerRoseRain() {
 function triggerHearts() {
   const c = document.getElementById('heartsBurst');
   c.classList.add('active');
-  const h = ['❤️', '🤍', '💕', '♥', '💖'];
+  const h = ['💗', '🤍', '💕', '♡', '💖'];
   for (let i = 0; i < 20; i++) {
     const el = document.createElement('div');
     el.style.position = 'absolute';
@@ -39,11 +39,12 @@ function triggerHearts() {
 function triggerMagic() {
   const b = document.getElementById('acceptBtn');
   b.innerHTML = '<span>Teşekkür ederim ♥</span>';
-  b.style.borderColor = '#B22234';
-  b.style.color = '#B22234';
-  triggerRoseRain();
-  setTimeout(triggerHearts, 800);
+  b.classList.add('accepted');
   b.onclick = null;
+  /* 3D taç yaprakları; WebGL yoksa eski emoji yağmuru */
+  const fallback = () => { triggerRoseRain(); setTimeout(triggerHearts, 800); };
+  if (window.startPetalRain) window.startPetalRain(b).catch(fallback);
+  else fallback();
 }
 
 /* ════════════════════════════════════════
@@ -69,7 +70,9 @@ function triggerMagic() {
     barFill.style.width = (p * 100) + '%';
     if (p >= 1) {
       done = true; overlay.classList.add('melted');
-      warm.classList.add('on'); hint.style.opacity = '0'; btn.style.display = 'none';
+      warm.classList.add('on'); hint.style.opacity = '0'; btn.style.display = 'none'; barFill.parentElement.style.opacity = '0';
+      /* buz eridi → mektup yazılmaya başlasın */
+      if (window.startLetterTypewriter) window.startLetterTypewriter();
       return;
     }
     raf = requestAnimationFrame(frame);

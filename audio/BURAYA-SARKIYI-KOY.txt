@@ -1,0 +1,6 @@
+Şarkı dosyanı bu klasöre şu isimle koy:
+
+    the-safest-place.mp3
+
+Farklı bir isim kullanmak istersen index.html içindeki
+<audio id="bgMusic" src="audio/the-safest-place.mp3" ...> satırını değiştir.

@@ -3,21 +3,22 @@
    ══════════════════════════════════════════ */
 *{margin:0;padding:0;box-sizing:border-box}
 :root{
-  --noir:#0D0A07;--cream:#FAF6F0;
-  --red-deep:#8B1A1A;--red:#B22234;
-  --red-glow:rgba(178,34,52,0.25);
-  --gold:#C5A55A;--gold-light:#E0CFA0;
-  --text-light:rgba(250,246,240,0.85);--text-muted:rgba(250,246,240,0.5);
+  /* Romantik palet: gece eriği zemin, pembe lilyum, beyaz gül, gül altını */
+  --noir:#140A0F;--plum:#241019;--cream:#FBF2F0;
+  --rose-deep:#B9537A;--rose:#E890AA;--blush:#F6C9D4;
+  --rose-glow:rgba(232,144,170,0.28);
+  --rosegold:#E2B4A4;--rosegold-light:#F5DDD3;
+  --text-light:rgba(251,242,240,0.85);--text-muted:rgba(251,242,240,0.5);
 }
 html{scroll-behavior:smooth}
-body{background:var(--noir);color:var(--cream);font-family:'Cormorant Garamond',serif;overflow-x:hidden}
+body{background:radial-gradient(ellipse 120% 60% at 50% 0%,rgba(90,30,55,.35),transparent 70%) fixed,radial-gradient(ellipse 90% 50% at 50% 100%,rgba(232,144,170,.07),transparent 70%) fixed,var(--noir);color:var(--cream);font-family:'Cormorant Garamond',serif;overflow-x:hidden}
 
 /* Grain overlay */
 body::before{content:'';position:fixed;inset:0;z-index:9998;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");opacity:.4}
 
 /* Particles */
 .particles{position:fixed;inset:0;pointer-events:none;z-index:0}
-.particle{position:absolute;width:2px;height:2px;background:var(--gold);border-radius:50%;opacity:0;animation:drift linear infinite}
+.particle{position:absolute;width:2px;height:2px;background:var(--blush);box-shadow:0 0 6px rgba(246,201,212,.8);border-radius:50%;opacity:0;animation:drift linear infinite}
 
 /* Responsive */
 @media(max-width:600px){.cards-grid{grid-template-columns:1fr}.card{padding:2rem 1.5rem}.letter{padding:2rem 1.5rem}}

@@ -7,6 +7,8 @@
   const ring = document.getElementById('shieldRing');
   const quote = document.getElementById('stormQuote');
   const btn = document.getElementById('stormBtn');
+  if (!canvas || !btn) return;
+  const btnLabel = btn.textContent;   // butonun orijinal yazısı (bırakınca geri gelir)
   const particles = [];
 
   /* Generate 60 chaotic storm particles */
@@ -33,14 +35,14 @@
 
   function hold(e) {
     e.preventDefault(); if (holding) return; holding = true;
-    fill.classList.add('on'); ring.classList.add('on'); quote.classList.add('calm');
+    fill.classList.add('on'); ring.classList.add('on'); if (quote) quote.classList.add('calm');
     btn.classList.add('holding'); btn.textContent = 'Bırakma...';
     particles.forEach(p => p.classList.add('calm'));
   }
   function release(e) {
     e.preventDefault(); if (!holding) return; holding = false;
-    fill.classList.remove('on'); ring.classList.remove('on'); quote.classList.remove('calm');
-    btn.classList.remove('holding'); btn.textContent = 'Bana Güven ve Basılı Tut';
+    fill.classList.remove('on'); ring.classList.remove('on'); if (quote) quote.classList.remove('calm');
+    btn.classList.remove('holding'); btn.textContent = btnLabel;
     particles.forEach(p => p.classList.remove('calm'));
   }
 
