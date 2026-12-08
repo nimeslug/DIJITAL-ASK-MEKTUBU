@@ -4,6 +4,8 @@ Pembe lilyumlar ve beyaz güllerden oluşan, tamamen kodla çizilmiş 3D bir buk
 
 <img width="1100" height="800" alt="giris-onizleme" src="https://github.com/user-attachments/assets/33688859-6793-49a0-bdda-dfc6d2de4e69" />
 <img width="1901" height="955" alt="Buket" src="https://github.com/user-attachments/assets/fe0c8454-5da0-47dc-a4ef-0541e67cea2e" />
+<img width="1894" height="225" alt="nimeslug" src="https://github.com/user-attachments/assets/2786398f-c8be-4a04-a7d7-484b022b0a38" />
+
 
 
 ## Özellikler
