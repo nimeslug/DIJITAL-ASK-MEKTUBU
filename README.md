@@ -3,8 +3,7 @@
 Pembe lilyumlar ve beyaz güllerden oluşan, tamamen kodla çizilmiş 3D bir buketle hazırlanmış romantik bir mektup sayfası.
 
 <img width="1100" height="800" alt="giris-onizleme" src="https://github.com/user-attachments/assets/33688859-6793-49a0-bdda-dfc6d2de4e69" />
-<img width="720" height="720" alt="buket-onizleme (1)" src="https://github.com/user-attachments/assets/0bd31be2-5f77-4a3c-8b3b-86a4794b021d" />
-
+<img width="1901" height="955" alt="Buket" src="https://github.com/user-attachments/assets/fe0c8454-5da0-47dc-a4ef-0541e67cea2e" />
 
 
 ## Özellikler
